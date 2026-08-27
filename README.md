@@ -1,10 +1,10 @@
 # Space Missions Database (PostgreSQL)
 
-![Database Diagram](docs/graph.png)
-
 This repository contains a PostgreSQL database project for managing space missions. It handles the allocation of
 scientists and tourists to space missions, calculates mission profitability, and enforces complex business rules based
 on passenger waitlists and country conflicts.
+
+![Database Diagram](docs/graph.png)
 
 ## Project Structure
 
@@ -64,7 +64,8 @@ automate this entire process:
 bash test_all_queries.sh
 ```
 
-*(Note: The `test_all_queries.sh` script assumes a local PostgreSQL instance running with the user `postgres` and password `postgres`. If your setup differs, please edit the variables at the top of the script.)*
+*(Note: The `test_all_queries.sh` script assumes a local PostgreSQL instance running with the user `postgres` and
+password `postgres`. If your setup differs, please edit the variables at the top of the script.)*
 
 ### 1. Prerequisites
 
